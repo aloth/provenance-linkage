@@ -16,8 +16,8 @@ authors:
   - family-names: Pahl
     given-names: Marc-Oliver
     orcid: "https://orcid.org/0000-0001-5241-3809"
-version: 1.0.2
-date-released: "2026-09-30"
+version: 1.0.3
+date-released: "2026-12-01"
 license: MIT
 type: dataset
 doi: "10.5281/zenodo.22011220"

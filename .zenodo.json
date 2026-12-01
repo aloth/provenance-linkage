@@ -1,0 +1,30 @@
+{
+  "title": "Reproducibility bundle for \"One Prediction Set, Two Reported Results: Provenance Linkage and a Reproducible Benchmark-Audit Sequence for AI-Text Detection\"",
+  "description": "Reproducibility bundle for \"One Prediction Set, Two Reported Results: Provenance Linkage and a Reproducible Benchmark-Audit Sequence for AI-Text Detection\".",
+  "upload_type": "dataset",
+  "access_right": "open",
+  "license": "mit-license",
+  "creators": [
+    {
+      "name": "Loth, Alexander",
+      "orcid": "0009-0003-9327-6865"
+    },
+    {
+      "name": "Butt, Fatima Sajid"
+    },
+    {
+      "name": "Kappes, Martin",
+      "orcid": "0000-0002-8768-8359"
+    },
+    {
+      "name": "Pahl, Marc-Oliver",
+      "orcid": "0000-0001-5241-3809"
+    }
+  ],
+  "keywords": [
+    "reproducibility",
+    "benchmark-audit",
+    "provenance",
+    "AI-text-detection"
+  ]
+}
